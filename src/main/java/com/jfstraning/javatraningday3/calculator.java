@@ -15,6 +15,7 @@ public class calculator {
         b=20;
         c=a+b;
         System.out.println("Sum= "+c);
+        //sum of 2 numbers
         
     }
     
